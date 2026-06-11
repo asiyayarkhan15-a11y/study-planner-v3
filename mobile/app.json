@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Study Planner",
+    "slug": "study-planner",
+    "version": "3.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#0E0C0A",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "softwareKeyboardLayoutMode": "pan"
+    }
+  }
+}
